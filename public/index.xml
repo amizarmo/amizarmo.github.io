@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>My New Hugo Site</title>
+    <link>http://localhost:1313/</link>
+    <description>Recent content on My New Hugo Site</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 28 Sep 2025 18:02:34 +0330</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My First Post</title>
+      <link>http://localhost:1313/posts/my-first-post/</link>
+      <pubDate>Sun, 28 Sep 2025 18:02:34 +0330</pubDate>
+      
+      <guid>http://localhost:1313/posts/my-first-post/</guid>
+      
+        <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;
+&lt;p&gt;This is &lt;strong&gt;bold&lt;/strong&gt; text, and this is &lt;em&gt;emphasized&lt;/em&gt; text.&lt;/p&gt;
+&lt;p&gt;Visit the &lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt; website!&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>http://localhost:1313/publications/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/publications/</guid>
+      
+        <description>&lt;p&gt;&lt;n&gt;&lt;/n&gt;&lt;/p&gt;
+&lt;h4 id=&#34;cell-free-biosynthesis-combined-with-deep-learning-accelerates-de-novo-development-of-antimicrobial-peptides&#34;&gt;Cell-free biosynthesis combined with deep learning accelerates de novo-development of antimicrobial peptides&lt;/h4&gt;
+&lt;p&gt;Pandi, A., Adam, D., &lt;strong&gt;Zare, A.&lt;/strong&gt;, et al. &lt;strong&gt;Nature Communications&lt;/strong&gt; 14, 7197 (2023) | &lt;a href=&#34;https://www.nature.com/articles/s41467-023-42434-9&#34;&gt;Paper&lt;/a&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h4 id=&#34;synthetic-minimal-cells-and-their-applications&#34;&gt;Synthetic minimal cells and their applications&lt;/h4&gt;
+&lt;p&gt;Yazdizadeh Kharrazi, A., &lt;strong&gt;Zare, A.&lt;/strong&gt;, Chapin, N., Ghavami, S., Pandi, A. Chapter 7 In: New Frontiers and Applications of Synthetic Biology. Academic Press (2022) | &lt;a href=&#34;https://doi.org/10.1016/B978-0-12-824469-2.00030-0&#34;&gt;Book Chapter&lt;/a&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h4 id=&#34;early-childhood-covid-19-a-comparative-report-of-20506-cases&#34;&gt;Early Childhood COVID-19: A Comparative Report of 20,506 Cases&lt;/h4&gt;
+&lt;p&gt;Zamani, R., &lt;strong&gt;Zare, A.&lt;/strong&gt;, Davoodi, S.Z., et al. The Pediatric Infectious Disease Journal 42(8) (2023) | &lt;a href=&#34;https://doi.org/10.1097/INF.0000000000003955&#34;&gt;Paper&lt;/a&gt;&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>http://localhost:1313/resume/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/resume/</guid>
+      
+        <description>&lt;h1 id=&#34;education&#34;&gt;Education&lt;/h1&gt;
+&lt;div style = &#34;display: flex; justify-content: space-between; width: 100%;&#34;&gt;
+    &lt;span&gt; &lt;b&gt; Doctor of Medicine &lt;/b&gt; &lt;/span&gt;
+    &lt;span&gt; Tehran, Iran | 2018-2025 &lt;/span&gt;
+&lt;/div&gt;
+Tehran university of medical sciences
+&lt;p&gt;&lt;n&gt;&lt;/n&gt;&lt;/p&gt;
+&lt;div style = &#34;display: flex; justify-content: space-between; width: 100%;&#34;&gt;
+    &lt;span&gt; &lt;b&gt; High school diploma in empirical sciences &lt;/b&gt; &lt;/span&gt;
+    &lt;span&gt; Tehran, Iran | 2018 &lt;/span&gt;
+&lt;/div&gt;
+National Organization for Development of Exceptional Talents (NODET)
+&lt;p&gt;&lt;n&gt;&lt;/n&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h1 id=&#34;research-experience&#34;&gt;Research Experience&lt;/h1&gt;
+&lt;div style = &#34;display: flex; justify-content: space-between; width: 100%;&#34;&gt;
+    &lt;span&gt; &lt;b&gt; Guest researcher &lt;/b&gt; &lt;/span&gt;
+    &lt;span&gt; Paris, France | Aug-Oct 2024 &lt;/span&gt;
+&lt;/div&gt;
+Laboratory of Structure and Instability of Genomes, National Museum of Natural History (MNHN) 
+&lt;ul&gt;
+&lt;li&gt;Focused on genome editing with &lt;b&gt; CRISPR-Cas9 &lt;/b&gt; and &lt;b&gt; Prime Editing &lt;/b&gt; in HEK cell-lines, and explored ways of increasing the editing efficiency; notably using a computational pipeline with deep learning models for predicting the efficieny of different pegRNA designs supervised by Prof. Jean-Paul Concordet.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style = &#34;display: flex; justify-content: space-between; width: 100%;&#34;&gt;
+    &lt;span&gt; &lt;b&gt; Researcher &lt;/b&gt; &lt;/span&gt;
+    &lt;span&gt; Tehran, Iran | Dec 2023-Dec 2024 &lt;/span&gt;
+&lt;/div&gt;
+Department of Biochemistry, Tarbiat Modares University
+&lt;ul&gt;
+&lt;li&gt;Focused on setting up in-vitro transcription-translation systems using bacterial cell lysate for &lt;b&gt;cell-free protein expression &lt;/b&gt; systems, supervised by Prof. Saman Hosseinkhaani.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div style = &#34;display: flex; justify-content: space-between; width: 100%;&#34;&gt;
+    &lt;span&gt; &lt;b&gt; Guest researcher | Remote &lt;/b&gt; &lt;/span&gt;
+    &lt;span&gt; Marburg, Germany | Apr-Oct 2022 &lt;/span&gt;
+&lt;/div&gt;
+Department of Biochemistry and Synthetic Metabolism, Max Planck Institute for Terrestrial Microbiology
+&lt;ul&gt;
+&lt;li&gt;Worked on &lt;b&gt; de-novo peptide design &lt;/b&gt; for discovering novel Anti-microbial Peptides &lt;b&gt; (AMPs) &lt;/b &gt;using &lt;b&gt;neural networks &lt;/b&gt; supervised by Dr. Amir Pandi and Prof. Tobias J. Erb.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h1 id=&#34;work-experience&#34;&gt;Work Experience&lt;/h1&gt;
+&lt;div style = &#34;display: flex; justify-content: space-between; width: 100%;&#34;&gt;
+    &lt;span&gt; &lt;b&gt; National Scientific Committee Member &lt;/b&gt; &lt;/span&gt;
+    &lt;span&gt; Tehran, Iran | 2018-Present &lt;/span&gt;
+&lt;/div&gt;
+for the Iranian biology olympiad (IrBO), National Foundation of Young Scholars Club
+&lt;p&gt;&lt;n&gt;&lt;/n&gt;&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title></title>
+      <link>http://localhost:1313/teaching/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/teaching/</guid>
+      
+        <description>&lt;p&gt;As a gold medal winner in the Iranian biology olympiad I have taught various subjects and courses to the elite high school students in this competition. I have also taught a course on AI in peptide design for AIRE MASTER. The following courses have open source material available.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Artigicial Intelligence in biotechnology and AMP design (English)&lt;/li&gt;
+&lt;li&gt;Mathematics for biologists (Persian)&lt;/li&gt;
+&lt;li&gt;Introduction to Artificial Intelligence (Persian)&lt;/li&gt;
+&lt;li&gt;Satistics (Persian)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h1 id=&#34;mathbio2024&#34;&gt;MathBio2024&lt;/h1&gt;
+&lt;p&gt;Essential mathematics for biologists. Taught in 2024 for biology olympiad students.
+An introduction to linear algebra, calculus and differential equations. I have tried to emphasize on core concepts and visual methods of analysis rather than mathematical formalism.
+This course is divided in to six chapters:&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>

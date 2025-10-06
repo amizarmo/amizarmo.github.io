@@ -1,0 +1,132 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[left=0.75in, right=0.75in, top=1in, bottom=1in]{geometry}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\usepackage{titlesec}
+
+% --- Customizations ---
+\hypersetup{
+	colorlinks=true,
+	linkcolor=blue,
+	filecolor=magenta,      
+	urlcolor=blue,
+	pdftitle={Amir Zare CV},
+	pdfpagemode=FullScreen,
+}
+
+\urlstyle{same}
+
+% Section formatting
+\titleformat{\section}
+{\Large\scshape\raggedright}
+{}{0em}
+{}[\titlerule]
+
+\pagestyle{empty} % No page numbers
+
+% --- Personal Information ---
+\newcommand{\myName}{Amir Zare M.D.}
+\newcommand{\myEmail}{amizarmo@gmail.com}
+\newcommand{\myPhone}{(+98) 9377741487}
+\newcommand{\myScholar}{https://scholar.google.com/citations?user=your_scholar_id} % Replace with actual link
+\newcommand{\myGithub}{https://github.com/amizarmo}
+\newcommand{\myAparat}{https://www.aparat.com/your_channel} % Replace with actual link
+
+\newcommand{\myFullName}{Amirhossein Zare Mohazabiyeh}
+
+\begin{document}
+	
+	% --- Header ---
+	\begin{center}
+		{\Huge \myName} \\
+		\vspace{2mm}
+		{\large \myFullName} \\
+		\vspace{4mm}
+		\faPhone* \myPhone \quad | \quad
+		\faEnvelope \hspace{1mm} \href{mailto:\myEmail}{\myEmail} \quad | \quad
+		\faGoogle \hspace{1mm} \href{\myScholar}{Google Scholar} \quad | \quad
+		\faGithub \hspace{1mm} \href{\myGithub}{Github} \quad | \quad
+		\faVideo \hspace{1mm} \href{\myAparat}{Aparat} \\
+
+	\end{center}
+	
+	% --- Education ---
+	\section{Education}
+	\begin{itemize}
+		\item \textbf{Doctor of Medicine (MD)} \hfill 2018 -- Present \\
+		Tehran University of Medical Sciences (TUMS), Tehran, Iran
+		\item \textbf{Diploma in Empirical Science} \hfill 2018 \\
+		Allame Helli Highschool (NODET), Tehran, Iran
+	\end{itemize}
+	
+	% --- Research Experience ---
+	\section{Research Experience}
+	\begin{itemize}
+		\item \textbf{Researcher} \hfill Aug -- Oct 2024 \\
+		\textit{Laboratory of Structure and Instability of Genomes, National Museum of Natural History (MNHN)}, Paris, France \\
+		Focused on genome editing with CRISPR-Cas9 and Prime Editing in HEK cell-lines under the supervision of Prof. Jean-Paul Concordet.
+		
+		\item \textbf{Guest Scientist (Remote)} \hfill Apr -- Oct 2022 \\
+		\textit{Department of Biochemistry and Synthetic Metabolism, Max Planck Institute for Terrestrial Microbiology}, Marburg, Germany \\
+		Worked on de-novo peptide design for discovering novel Anti-microbial Peptides (AMPs) using AI and neural networks under the supervision of Dr. Amir Pandi and Prof. Tobias J. Erb.
+		
+		\item \textbf{Research Assistant} \hfill Dec 2023 -- Dec 2024 \\
+		\textit{Department of Biochemistry, Tarbiat Modares University}, Tehran, Iran \\
+		Assisted in setting up in-vitro transcription-translation systems using bacterial cell lysate for cell-free protein expression systems, supervised by Prof. Saman Hosseinkhaani.
+		
+		\item \textbf{Research Assistant} \hfill Sep 2018 -- Sep 2019 \\
+		\textit{Department of Biotechnology, University of Tehran}, Tehran, Iran \\
+		Worked on the directed evolution of metabolic pathways using the Phage Assisted Continuous Evolution (PACE) method, supervised by Prof. Sayed-Amir Marashi.
+	\end{itemize}
+	
+	% --- Publications ---
+	\section{Publications}
+	\begin{enumerate}
+		\item Pandi, A., Adam, D., \textbf{Zare, A.}, et al. Cell-free biosynthesis combined with deep learning accelerates de novo-development of antimicrobial peptides. \textit{Nat Commun} 14, 7197 (2023). \href{https://doi.org/10.1038/s41467-023-42434-9}{DOI: 10.1038/s41467-023-42434-9}
+		
+		\item Yazdizadeh Kharrazi, A., \textbf{Zare, A.}, Chapin, N., Ghavami, S., Pandi, A. Chapter 7 - Synthetic minimal cells and their applications. In: Singh, V. (Ed.), \textit{New Frontiers and Applications of Synthetic Biology}. Academic Press, 2022, pp. 83-101. \href{https://doi.org/10.1016/B978-0-12-824469-2.00030-0}{DOI: 10.1016/B978-0-12-824469-2.00030-0}
+		
+		\item Zamani, R.*, \textbf{Zare, A.*}, Davoodi, S.Z., et al. Early Childhood COVID-19: A Comparative Report of 20,506 Cases. \textit{The Pediatric Infectious Disease Journal} 42(8):p e293-e295, August 2023.\\ \href{https://doi.org/10.1097/INF.0000000000003955}{DOI: 10.1097/INF.0000000000003955} (*Equal contribution)
+		
+		\item Masrour, M., \textbf{Zare, A.}, Presedo, A. et al. Intrathecal baclofen efficacy for managing motor function and spasticity severity in patients with cerebral palsy: a systematic review and meta-analysis. \textit{BMC Neurol} 24, 143 (2024). \href{https://doi.org/10.1186/s12883-024-03647-7}{DOI: 10.1186/s12883-024-03647-7}
+	\end{enumerate}
+	
+	% --- Work Experience ---
+	\section{Work Experience}
+	\begin{itemize}
+		\item \textbf{Scientific Committee Member}, Iranian Biology Olympiad (IrBO) \hfill 2018 -- Present \\
+		Supervised by Prof. Saman Hosseinkhaani.
+		\item \textbf{Jury Member}, International Biology Olympiad (IBO) for the Iranian National Team
+		\begin{itemize}
+			\item 2024, Kazakhstan \hfill Jul 2024
+			\item 2023, United Arab Emirates \hfill Jul 2023
+			\item 2022, Armenia \hfill Jul 2022
+			\item 2020 Challenge, Japan \hfill Aug 2020
+		\end{itemize}
+	\end{itemize}
+	
+	% --- Teaching Experience ---
+	\section{Teaching Experience}
+	\begin{itemize}
+		\item \textbf{Lecturer}, AIRE MASTER, Learning Planet Institute, Université Paris Cité, INSERM \hfill Sep 2024 -- Feb 2025 \\
+		Taught "Artificial Intelligence for Biotechnology and Antimicrobial Development" (15 hours).
+		
+		\item \textbf{Instructor}, National Foundation of Young Scholars Club, Tehran, Iran \hfill 2018 -- Present \\
+		Delivered various courses for elite high-school students. Open source materials available on personal Aparat and Github.
+		\begin{itemize}
+			\item Essential Mathematics (12 hours)
+			\item Artificial Intelligence (12 hours)
+			\item The CRISPR-Cas System and Genome Editing (16 hours)
+			\item Practical Molecular Biology Workshop (4 days)
+		\end{itemize}
+	\end{itemize}
+	
+	% --- Honors and Awards ---
+	\section{Honors and Awards}
+	\begin{itemize}
+		\item \textbf{Gold Medalist}, Iranian Biology Olympiad (IrBO) \hfill 2017
+		\item \textbf{Silver Medalist}, Iranian Stem Cells and Regenerative Medicine (ISRO) \hfill 2016
+		\item \textbf{Ranked 2nd}, Brain Bee Neuroscience Competition (National Stage) \hfill 2016
+	\end{itemize}
+	
+\end{document}

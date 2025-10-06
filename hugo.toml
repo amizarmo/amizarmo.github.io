@@ -1,0 +1,68 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'My New Hugo Site'
+theme = 'anatole'
+
+[params]
+title = "Amir Zare, MD"
+author = "Amir Zare"
+description = """
+biological systems design enthusiast
+"""
+profilePicture = "images/profile_pic.jpg"
+
+[[params.socialIcons]]
+icon = "fa-brands fa-google-scholar"
+title = "Scholar"
+url = "https://scholar.google.com/citations?user=33aJEc0AAAAJ&hl=en&oi=ao"
+
+[[params.socialIcons]]
+icon = "fa-brands fa-linkedin"
+title = "Linkedin"
+url = "https://linkedin.com/in/amir-zare-42b595201"
+
+[[params.socialIcons]]
+icon = "fa-brands fa-github"
+title = "GitHub"
+url = "https://github.com/amizarmo"
+
+[[params.socialIcons]]
+icon = "fa-solid fa-envelope"
+title = "e-mail"
+url = "mailto:amizarmo@gmail.com"
+
+[menu]
+
+  [[menu.main]]
+  name = "Home"
+  identifier = "home"
+  weight = 100
+  url = "/"
+
+  [[menu.main]]
+  name = "Resume"
+  weight = 200
+  identifier = "resume"
+  url = "/resume/"
+
+  [[menu.main]]
+  name = "Publications"
+  weight = 300
+  identifier = "publications"
+  url = "/publications/"
+
+  [[menu.main]]
+  name = "Teaching"
+  weight = 400
+  identifier = "teaching"
+  url = "/teaching/"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      # Set 'unsafe' to true to allow raw HTML in markdown files.
+      unsafe = true
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'

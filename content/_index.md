@@ -1,0 +1,2 @@
+&NewLine;  
+I am Amir Zare. A medical graduate from Tehran. I am interested in computational biology research with the end goal of drug discovery and novel theraputics. I am mainly interested in the use of AI models in peptide and protein design, the shape of protein fitness landscapes and protein large language models. I also love reading on history of science and teaching various subjects to high school students in the biology olympiad as a previous gold medalist.
